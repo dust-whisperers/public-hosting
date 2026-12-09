@@ -17,13 +17,27 @@ The front is the pitch. The back lists what each package cleans, room by room.
 ## Customer welcome one-pager
 
 For customers who have booked: what happens before, during and after a visit,
-how to get the home ready, what happens if plans change, and how to reach us.
-Its QR code opens the customer account at `account.dustwhisperers.com`.
+their arrival window, the package they booked with its services by room, how
+to get the home ready, what happens if plans change, how to ask us back, and
+how to reach a person.
+
+**The files here are the design, filled in with a sample booking.** The real
+sheet is made for each booking and shows only that customer's arrival window
+and package. Do not send these files to a customer. In the HTML, the parts
+that change per booking carry a `data-field` attribute.
+
+It has two QR codes:
+
+- the customer account at `account.dustwhisperers.com` (entry notes, changing
+  or skipping a visit, the referral code);
+- the come-back form at `dustwhisperers.com/come-back`
+  (`source/assets/qr-come-back.svg`). That address has to answer before a
+  sheet goes to anyone.
 
 | File | Use |
 |---|---|
-| `customer/dust-whisperers-customer-welcome-one-pager.pdf` | Printing or attaching to an email. |
-| `customer/dust-whisperers-customer-welcome-one-pager.png` | Sending as an image. |
+| `customer/dust-whisperers-customer-welcome-one-pager.pdf` | The design as a PDF, with the sample booking. |
+| `customer/dust-whisperers-customer-welcome-one-pager.png` | The design as an image, with the sample booking. |
 
 ## Cleaner one-pager
 
