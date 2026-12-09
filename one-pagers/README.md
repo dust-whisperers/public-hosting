@@ -17,8 +17,14 @@ The front is the pitch. The back lists what each package cleans, room by room.
 ## Customer welcome one-pager
 
 For customers who have booked: what happens before, during and after a visit,
-how to get the home ready, what happens if plans change, and how to reach us.
-Its QR code opens the customer account at `account.dustwhisperers.com`.
+what each package covers, how to get the home ready, what happens if plans
+change, how to ask us back, and how to reach a person. It has two QR codes:
+
+- the customer account at `account.dustwhisperers.com` (entry notes, changing
+  or skipping a visit, the referral code);
+- the come-back form at `dustwhisperers.com/come-back`
+  (`source/assets/qr-come-back.svg`). That address has to answer before the
+  sheet is sent to anyone.
 
 | File | Use |
 |---|---|
