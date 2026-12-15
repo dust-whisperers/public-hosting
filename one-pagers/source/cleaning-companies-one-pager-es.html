@@ -15,7 +15,11 @@ a{color:inherit}
 .sheet:last-child{break-after:auto}
 .d{font-family:'Bricolage Grotesque','Figtree',system-ui,sans-serif}
 .pad{padding-left:44px;padding-right:44px}
-.top{padding-top:32px;display:flex;flex-direction:column}
+.top{padding-top:32px;display:flex;flex-direction:column;position:relative}
+.top>*,.cta>*{position:relative;z-index:1}
+.arcs{position:absolute!important;z-index:0!important;fill:none}
+.top>.arcs{left:0;top:0;opacity:.38;stroke:var(--accent)}
+.cta>.arcs{right:0;bottom:0;opacity:.5;stroke:#FFDA7A}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .brand{font-size:23px;line-height:28px;font-weight:800;letter-spacing:-0.02em}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:15px;background:var(--tint);font-size:13px;line-height:18px;font-weight:700;white-space:nowrap}
@@ -38,7 +42,7 @@ h2{margin:0;font-weight:700;letter-spacing:-0.02em;line-height:1.12}
 .tick{flex:none;width:22px;height:22px;border-radius:11px;background:var(--green-tint);color:var(--green);display:flex;align-items:center;justify-content:center}
 .band .tick,.tick.on-card{background:var(--card)}
 .li{display:flex;gap:10px}
-.cta{background:var(--accent);padding-top:16px;padding-bottom:16px;display:flex;align-items:center;gap:20px}
+.cta{background:var(--accent);padding-top:16px;padding-bottom:16px;display:flex;align-items:center;gap:20px;position:relative;overflow:hidden}
 .qr{flex:none;background:#fff;border-radius:16px;padding:9px}
 .qr img{display:block;width:92px;height:92px}
 .label{font-size:13.5px;line-height:18px;font-weight:700}
@@ -47,6 +51,7 @@ h2{margin:0;font-weight:700;letter-spacing:-0.02em;line-height:1.12}
 <body>
 <section class="sheet">
   <div class="top pad" style="padding-top: 28px">
+    <svg class="arcs" aria-hidden="true" width="816" height="260" viewBox="0 0 816 260"><circle cx="846" cy="-34" r="118" stroke-width="30"/><circle cx="846" cy="-34" r="172" stroke-width="22"/><circle cx="846" cy="-34" r="222" stroke-width="15"/></svg>
     <div class="bar">
       <div class="d brand">Dust Whisperers</div>
       <div class="chip">Para compañías de limpieza · Dallas–Fort Worth</div>
@@ -102,6 +107,7 @@ h2{margin:0;font-weight:700;letter-spacing:-0.02em;line-height:1.12}
   </div>
 
   <div class="cta pad">
+    <svg class="arcs" aria-hidden="true" width="300" height="180" viewBox="0 0 300 180"><circle cx="324" cy="220" r="96" stroke-width="30"/><circle cx="324" cy="220" r="150" stroke-width="22"/><circle cx="324" cy="220" r="200" stroke-width="15"/></svg>
     <div class="qr"><img src="assets/qr-partners-landing-es.svg" alt="Código QR para la página de socios de Dust Whisperers en español"></div>
     <div style="flex: 1; min-width: 0">
       <div class="label">Empiece la plática</div>
