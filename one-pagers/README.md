@@ -82,8 +82,14 @@ There is no Spanish version of the customer two-pager.
 To rebuild a PDF, open the HTML file in Chrome and print to PDF with paper size
 Letter, margins set to None and background graphics switched on.
 
-The type is Cormorant Garamond and DM Sans, loaded from Google Fonts.
+The cleaner sheet and the cleaning companies sheet are in the new look: warm
+paper, near-black ink and one marigold accent, set in Bricolage Grotesque and
+Figtree. The customer sheets are still in the earlier look, set in Cormorant
+Garamond and DM Sans. All four typefaces load from Google Fonts.
 
-The room behind the top of the customer front, the cleaner sheet and the
-cleaning companies sheet is `source/assets/living-room.jpg`, an illustrative
-image.
+The room behind the top of the customer front is
+`source/assets/living-room.jpg`, an illustrative image. The cleaner sheet and
+the cleaning companies sheet use no photograph.
+
+The opening drawn on the cleaner sheet is an example, shown the way the Clean
+Smart app shows one.

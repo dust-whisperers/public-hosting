@@ -4,132 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=816">
 <title>Dust Whisperers cleaner one-pager</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=DM+Sans:wght@300;400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
 <style>
-html,body{margin:0;background:#131009}
+:root{--ground:#F5F1E8;--card:#FFFDF8;--inset:#ECE6D9;--line:#E2DACB;--ink:#17140F;--ink2:#554E43;--accent:#FFC42E;--tint:#FFEDB8;--honey:#7A4E00;--green:#0E6A4E;--green-tint:#DCF0E5}
+html,body{margin:0;background:var(--ground)}
 a{color:inherit}
-.sheet{width:816px;height:1056px;overflow:hidden;break-after:page}
-.sheet:last-child{break-after:auto}
 @page{size:816px 1056px;margin:0}
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.sheet{width:816px;height:1056px;box-sizing:border-box;overflow:hidden;break-after:page;background:var(--ground);color:var(--ink);font-family:'Figtree',system-ui,sans-serif;font-size:14px;line-height:20px;display:flex;flex-direction:column;justify-content:space-between}
+.sheet:last-child{break-after:auto}
+.d{font-family:'Bricolage Grotesque','Figtree',system-ui,sans-serif}
+.pad{padding-left:44px;padding-right:44px}
+.top{padding-top:32px;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-size:23px;line-height:28px;font-weight:800;letter-spacing:-0.02em}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:15px;background:var(--tint);font-size:13px;line-height:18px;font-weight:700;white-space:nowrap}
+.chip.on-inset{background:var(--card)}
+.chip.plain{background:var(--inset)}
+.chip.good{background:var(--green-tint);color:var(--green)}
+.chip.sm{font-size:12.5px;line-height:17px;padding:4px 10px;gap:5px}
+.pill{flex:none;background:var(--ink);color:var(--card);border-radius:14px;padding:4px 12px;font-size:13px;line-height:18px;font-weight:700}
+h1{margin:0;font-weight:800;letter-spacing:-0.03em;line-height:1.02}
+.hi{background:linear-gradient(transparent 58%,var(--accent) 58%);padding:0 5px;margin:0 -5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{margin:0;font-size:17px;line-height:25px;color:var(--ink2)}
+.tintcard{background:var(--tint);border-radius:26px;padding:12px}
+.tile{background:var(--card);border-radius:18px;padding:10px 12px 11px}
+.card{background:var(--card);border-radius:22px;padding:11px 15px 12px}
+.tile.tint{background:var(--tint);border-radius:20px;padding:11px 13px 12px}
+.h3{font-size:16.5px;line-height:21px;font-weight:700;letter-spacing:-0.01em}
+.sub{font-size:13.5px;line-height:19px;color:var(--ink2)}
+.band{background:var(--inset);padding-top:18px;padding-bottom:18px}
+h2{margin:0;font-weight:700;letter-spacing:-0.02em;line-height:1.12}
+.tick{flex:none;width:22px;height:22px;border-radius:11px;background:var(--green-tint);color:var(--green);display:flex;align-items:center;justify-content:center}
+.band .tick,.tick.on-card{background:var(--card)}
+.li{display:flex;gap:10px}
+.cta{background:var(--accent);padding-top:16px;padding-bottom:16px;display:flex;align-items:center;gap:20px}
+.qr{flex:none;background:#fff;border-radius:16px;padding:9px}
+.qr img{display:block;width:92px;height:92px}
+.label{font-size:13.5px;line-height:18px;font-weight:700}
 </style>
 </head>
 <body>
 <section class="sheet">
-<div style="width: 816px; height: 1056px; box-sizing: border-box; overflow: hidden; position: relative; z-index: 0; background: #131009; color: #e9e0d3; font-family: 'DM Sans', system-ui, sans-serif; padding: 40px 48px 0; display: flex; flex-direction: column; justify-content: space-between">
-  <div aria-hidden="true" style="position: absolute; z-index: -1; left: 0; top: 0; width: 816px; height: 400px; overflow: hidden">
-    <img src="assets/living-room.jpg" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 72% 42%">
-    <div style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(19,16,9,0.9) 0%, rgba(19,16,9,0.7) 15%, rgba(19,16,9,0.2) 33%, rgba(19,16,9,0.5) 62%, #131009 100%), linear-gradient(90deg, rgba(19,16,9,0.88) 0%, rgba(19,16,9,0.72) 44%, rgba(19,16,9,0.16) 100%)"></div>
-  </div>
-
-
-  <div style="display: flex; justify-content: space-between; align-items: flex-start">
-    <img src="assets/wordmark-lightink.png" alt="The Dust Whisperers" style="width: 175px; height: 52px">
-    <div style="font-size: 12px; font-weight: 500; letter-spacing: 2.4px; text-transform: uppercase; color: #c4965a; padding-top: 8px">Now hiring cleaners · Dallas–Fort Worth</div>
-  </div>
-
-  <div>
-    <h1 style="margin: 18px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: 62px; line-height: 1.02; letter-spacing: -0.5px">Get paid like <em style="font-style: italic; color: #c4965a">the best.</em></h1>
-    <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.55; color: #c8bfb3">Clean the biggest homes in Dallas, on the days you choose.</p>
-  </div>
-
-  <div style="margin-top: 16px; border-top: 1px solid rgba(196,150,90,0.7); border-bottom: 1px solid rgba(196,150,90,0.3); padding: 10px 0; display: grid; grid-template-columns: 116px 116px 116px minmax(0, 1fr); gap: 20px; align-items: center">
-    <div>
-      <div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: 50px; line-height: 1; color: #c4965a">40%</div>
-      <div style="font-size: 13.5px; font-weight: 500; margin-top: 4px">Entry</div>
-      <div style="font-size: 12px; color: #a89f94">Typically 1–3 years</div>
-      <div style="font-size: 12.5px; font-weight: 500; color: #c4965a; margin-top: 3px; white-space: nowrap">≈ $17–24 an hour*</div>
+  <div class="top pad" style="padding-top: 32px">
+    <div class="bar">
+      <div class="d brand">Dust Whisperers</div>
+      <div class="chip">Now hiring cleaners · Dallas–Fort Worth</div>
     </div>
-    <div>
-      <div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: 50px; line-height: 1; color: #c4965a">45%</div>
-      <div style="font-size: 13.5px; font-weight: 500; margin-top: 4px">Mid</div>
-      <div style="font-size: 12px; color: #a89f94">Typically 3–9 years</div>
-      <div style="font-size: 12.5px; font-weight: 500; color: #c4965a; margin-top: 3px; white-space: nowrap">≈ $20–28 an hour*</div>
-    </div>
-    <div>
-      <div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: 50px; line-height: 1; color: #c4965a">50%</div>
-      <div style="font-size: 13.5px; font-weight: 500; margin-top: 4px">Senior</div>
-      <div style="font-size: 12px; color: #a89f94">Typically 10+ years</div>
-      <div style="font-size: 12.5px; font-weight: 500; color: #c4965a; margin-top: 3px; white-space: nowrap">≈ $24–34 an hour*</div>
-    </div>
-    <div style="border-left: 1px solid rgba(196,150,90,0.3); padding-left: 20px; font-size: 13.5px; line-height: 1.5; color: #c8bfb3">Of every job you complete, plus 100% of your tips. When we discount a job, we split the discount with you. Paid weekly.<div style="font-size: 11.5px; color: #a89f94; margin-top: 5px">* Estimate for each hour you spend cleaning. You are paid per job, not by the hour.</div></div>
-  </div>
+    <h1 class="d" style="font-size: 64px; margin-top: 18px">Get paid like <span class="hi">the best.</span></h1>
+    <p class="lead" style="margin-top: 8px">Clean the biggest homes in Dallas, on the days you choose.</p>
 
-  <div style="margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
-    <div>
-      <div style="font-size: 14px; font-weight: 500; line-height: 1.3">Fewer homes, done right</div>
-      <div style="font-size: 12.5px; line-height: 1.45; color: #c8bfb3; margin-top: 3px">Nobody is timing you against the next address. Cash bonuses when clients call out great work.</div>
+    <div class="tintcard" style="margin-top: 16px; display: grid; grid-template-columns: repeat(3, 136px) minmax(0, 1fr); gap: 10px; align-items: stretch">
+      <div class="tile">
+        <div class="d" style="font-size: 38px; line-height: 38px; font-weight: 800; letter-spacing: -0.03em">40%</div>
+        <div style="font-size: 15px; line-height: 20px; font-weight: 700; margin-top: 3px">Entry</div>
+        <div style="font-size: 12.5px; line-height: 17px; color: var(--ink2); white-space: nowrap">Typically 1–3 years</div>
+        <div style="font-size: 13px; line-height: 18px; font-weight: 700; color: var(--honey); white-space: nowrap; margin-top: 1px">≈ $17–24 an hour*</div>
+      </div>
+      <div class="tile">
+        <div class="d" style="font-size: 38px; line-height: 38px; font-weight: 800; letter-spacing: -0.03em">45%</div>
+        <div style="font-size: 15px; line-height: 20px; font-weight: 700; margin-top: 3px">Mid</div>
+        <div style="font-size: 12.5px; line-height: 17px; color: var(--ink2); white-space: nowrap">Typically 3–9 years</div>
+        <div style="font-size: 13px; line-height: 18px; font-weight: 700; color: var(--honey); white-space: nowrap; margin-top: 1px">≈ $20–28 an hour*</div>
+      </div>
+      <div class="tile">
+        <div class="d" style="font-size: 38px; line-height: 38px; font-weight: 800; letter-spacing: -0.03em">50%</div>
+        <div style="font-size: 15px; line-height: 20px; font-weight: 700; margin-top: 3px">Senior</div>
+        <div style="font-size: 12.5px; line-height: 17px; color: var(--ink2); white-space: nowrap">Typically 10+ years</div>
+        <div style="font-size: 13px; line-height: 18px; font-weight: 700; color: var(--honey); white-space: nowrap; margin-top: 1px">≈ $24–34 an hour*</div>
+      </div>
+      <div style="padding: 2px 4px 2px 8px; display: flex; align-items: center; font-size: 14.5px; line-height: 20.5px; font-weight: 600">Of every job you complete, plus 100% of your tips. When we discount a job, we split the discount with you. Paid weekly.</div>
     </div>
-    <div>
-      <div style="font-size: 14px; font-weight: 500; line-height: 1.3">Work on your terms</div>
-      <div style="font-size: 12.5px; line-height: 1.45; color: #c8bfb3; margin-top: 3px">Pick up 1–4 quality jobs a week to start. You set the days and the radius.</div>
+    <div style="margin-top: 6px; padding: 0 4px; font-size: 12.5px; line-height: 17px; color: var(--ink2)">* Estimate for each hour you spend cleaning. You are paid per job, not by the hour.</div>
+
+    <div style="margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+    <div class="card">
+      <div class="d h3">Fewer homes, done right</div>
+      <div class="sub" style="margin-top: 3px">Nobody is timing you against the next address. Cash bonuses when clients call out great work.</div>
     </div>
-    <div>
-      <div style="font-size: 14px; font-weight: 500; line-height: 1.3">A real path to W-2</div>
-      <div style="font-size: 12.5px; line-height: 1.45; color: #c8bfb3; margin-top: 3px">For those who want it: healthcare, 401(k) match and 21 PTO days. Timing may shift as we grow.</div>
+    <div class="card">
+      <div class="d h3">Work on your terms</div>
+      <div class="sub" style="margin-top: 3px">Pick up 1–4 quality jobs a week to start. You set the days and the radius.</div>
+    </div>
+    <div class="card">
+      <div class="d h3">A real path to W-2</div>
+      <div class="sub" style="margin-top: 3px">For those who want it: healthcare, 401(k) match and 21 PTO days. Timing may shift as we grow.</div>
+    </div>
     </div>
   </div>
 
-  <div style="margin: 16px -48px 0; background: #2c2315; color: #e9e0d3; padding: 18px 48px">
-    <div style="font-size: 12px; font-weight: 500; letter-spacing: 2.2px; text-transform: uppercase; color: #c4965a">The platform, working for you</div>
-    <div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: 28px; line-height: 1.12; margin-top: 5px">We book the jobs and collect the payment. <em style="font-style: italic; color: #c4965a">You clean.</em></div>
-    <div style="margin-top: 14px; display: flex; gap: 24px; align-items: flex-start">
+  <div class="band pad" style="padding-top: 16px; padding-bottom: 16px">
+    <div class="chip on-inset">The platform, working for you</div>
+    <h2 class="d" style="font-size: 26px; margin-top: 8px">We book the jobs and collect the payment. <span class="hi">You clean.</span></h2>
+    <div style="margin-top: 12px; display: flex; gap: 22px; align-items: flex-start">
       <div style="flex: none; width: 300px">
-        <div style="background: #131009; color: #e9e0d3; border: 1px solid rgba(196,150,90,0.3); border-top: 2px solid #c4965a">
-          <div style="padding: 13px 14px 0">
-            <div style="display: flex; align-items: center; gap: 10px">
-              <span style="flex: 1; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 18px; line-height: 1.2">Sat Nov 21 · 10:00 AM</span>
-              <span style="padding: 2px 7px; background: rgba(196,150,90,0.1); border: 1px solid rgba(196,150,90,0.45); font-size: 10px; font-weight: 500; letter-spacing: 1.2px; text-transform: uppercase; color: #c4965a">New</span>
+        <div style="background: var(--card); border-radius: 24px; padding: 14px 16px 16px">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px">
+            <div>
+              <div style="font-size: 13px; line-height: 17px; font-weight: 600; color: var(--ink2)">You’re paid</div>
+              <div class="d" style="font-size: 34px; line-height: 36px; font-weight: 800; letter-spacing: -0.03em">$100.00</div>
             </div>
-            <div style="font-size: 11.5px; color: #a89f94; margin-top: 4px">Standard clean · est 3 hr 45 min · Frisco</div>
-            <div style="display: flex; gap: 12px; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(196,150,90,0.25)">
-              <div><div style="font-size: 10px; font-weight: 500; letter-spacing: 1.4px; text-transform: uppercase; color: #c4965a">Payout</div><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; line-height: 1.15; margin-top: 1px">$100.00</div></div>
-              <div><div style="font-size: 10px; font-weight: 500; letter-spacing: 1.4px; text-transform: uppercase; color: #c4965a">Services</div><div style="font-size: 12px; color: #c8bfb3; margin-top: 6px">10 services</div></div>
-              <div style="flex: 1"><div style="font-size: 10px; font-weight: 500; letter-spacing: 1.4px; text-transform: uppercase; color: #c4965a">Fits</div><div style="font-size: 12px; color: #5cc9a0; margin-top: 6px; white-space: nowrap">Your Saturday is open</div></div>
+            <div style="text-align: right">
+              <div class="d" style="font-size: 17px; line-height: 22px; font-weight: 700">Sat, Nov 21</div>
+              <div style="font-size: 13.5px; line-height: 18px; color: var(--ink2)">10:00 AM</div>
             </div>
           </div>
-          <div style="display: flex; align-items: center; gap: 8px; padding: 12px 14px 13px">
-            <span style="flex: 1; height: 36px; display: flex; align-items: center; justify-content: center; background: rgba(196,150,90,0.16); border: 1px solid #c4965a; box-sizing: border-box; color: #c4965a; font-size: 10.5px; font-weight: 500; letter-spacing: 1.7px; text-transform: uppercase">Claim this job</span>
-            <span style="height: 36px; box-sizing: border-box; padding: 0 14px; display: flex; align-items: center; border: 1px solid rgba(196,150,90,0.45); color: #c4965a; font-size: 10.5px; font-weight: 500; letter-spacing: 1.7px; text-transform: uppercase">Details</span>
+          <div style="font-size: 13.5px; line-height: 19px; color: var(--ink2); margin-top: 6px; white-space: nowrap">Standard clean · est 3 hr 45 min · Frisco</div>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px">
+            <span class="chip sm plain">10 services</span>
+            <span class="chip sm good"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your Saturday is open</span>
+          </div>
+          <div style="display: flex; gap: 8px; margin-top: 12px">
+            <span style="flex: 1; height: 42px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700">Take this job</span>
+            <span style="height: 42px; padding: 0 16px; border-radius: 14px; background: var(--inset); display: flex; align-items: center; font-size: 15px; font-weight: 700">Details</span>
           </div>
         </div>
-        <div style="font-size: 12px; color: #a89f94; margin-top: 7px">Example opening, shown at the Entry rate (40%).</div>
+        <div style="font-size: 12.5px; line-height: 17px; color: var(--ink2); margin-top: 7px">Example opening, shown at the Entry rate (40%).</div>
       </div>
-      <ul style="flex: 1; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 13px; line-height: 1.38; color: #c8bfb3">
-        <li style="position: relative; padding-left: 23px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 0; top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><strong style="font-weight: 500; color: #e9e0d3">Jobs come to you.</strong> Openings matched to your radius and days ping your phone.</li>
-        <li style="position: relative; padding-left: 23px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 0; top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><strong style="font-weight: 500; color: #e9e0d3">See the pay first.</strong> Your payout shows before you claim.</li>
-        <li style="position: relative; padding-left: 23px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 0; top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><strong style="font-weight: 500; color: #e9e0d3">Boosted pay on open jobs.</strong> When a job needs taking, we add a boost to what it pays.</li>
-        <li style="position: relative; padding-left: 23px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 0; top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><strong style="font-weight: 500; color: #e9e0d3">Drive time and fuel, counted.</strong> Distance, traffic and fuel cost are figured for each job.</li>
-        <li style="position: relative; padding-left: 23px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 0; top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><strong style="font-weight: 500; color: #e9e0d3">No chasing payment.</strong> Customers pay by card when they book. We pay you weekly.</li>
-      </ul>
+      <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+        <div class="li"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 14px; line-height: 19.5px"><strong style="font-weight: 700">Jobs come to you.</strong> <span style="color: var(--ink2)">Openings matched to your radius and days ping your phone.</span></div></div>
+        <div class="li"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 14px; line-height: 19.5px"><strong style="font-weight: 700">See the pay first.</strong> <span style="color: var(--ink2)">Your payout shows before you claim.</span></div></div>
+        <div class="li"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 14px; line-height: 19.5px"><strong style="font-weight: 700">Boosted pay on open jobs.</strong> <span style="color: var(--ink2)">When a job needs taking, we add a boost to what it pays.</span></div></div>
+        <div class="li"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 14px; line-height: 19.5px"><strong style="font-weight: 700">Drive time and fuel, counted.</strong> <span style="color: var(--ink2)">Distance, traffic and fuel cost are figured for each job.</span></div></div>
+        <div class="li"><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 14px; line-height: 19.5px"><strong style="font-weight: 700">No chasing payment.</strong> <span style="color: var(--ink2)">Customers pay by card when they book. We pay you weekly.</span></div></div>
+      </div>
     </div>
   </div>
 
-  <div style="margin-top: 16px">
-    <div style="font-size: 12px; font-weight: 500; letter-spacing: 2.4px; text-transform: uppercase; color: #c4965a">What you'll need to start</div>
-    <div style="margin-top: 8px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; font-size: 12.5px; line-height: 1.4; color: #c8bfb3">
-      <div style="display: flex; gap: 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><span>18+, background check, U.S. work authorization</span></div>
-      <div style="display: flex; gap: 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><span>Reliable vehicle, license and auto insurance</span></div>
-      <div style="display: flex; gap: 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><span>Smartphone with a camera and a data plan</span></div>
-      <div style="display: flex; gap: 8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c4965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12.500l4.500 4.500L19 7.500"></path></svg><span>Your own green, non-toxic supplies and gear</span></div>
+  <div class="pad">
+    <div class="d" style="font-size: 18px; line-height: 23px; font-weight: 700; letter-spacing: -0.01em">What you’ll need to start</div>
+    <div style="margin-top: 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 20px">
+      <div class="li"><span class="tick" style="background: var(--green-tint)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 13.5px; line-height: 19px">18+, background check, U.S. work authorization</div></div>
+      <div class="li"><span class="tick" style="background: var(--green-tint)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 13.5px; line-height: 19px">Reliable vehicle, license and auto insurance</div></div>
+      <div class="li"><span class="tick" style="background: var(--green-tint)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 13.5px; line-height: 19px">Smartphone with a camera and a data plan</div></div>
+      <div class="li"><span class="tick" style="background: var(--green-tint)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div style="flex: 1; font-size: 13.5px; line-height: 19px">Your own green, non-toxic supplies and gear</div></div>
     </div>
   </div>
 
-  <div style="margin: 20px -48px 0; background: #c4965a; color: #131009; padding: 18px 48px; display: flex; align-items: center; gap: 22px">
-    <div style="background: #faf7f2; padding: 8px; flex: none">
-      <img src="assets/qr-contractor.svg" alt="QR code for contractor.dustwhisperers.com" style="display: block; width: 88px; height: 88px">
-    </div>
+  <div class="cta pad">
+    <div class="qr"><img src="assets/qr-contractor.svg" alt="QR code for contractor.dustwhisperers.com"></div>
     <div style="flex: 1; min-width: 0">
-      <div style="font-size: 12px; font-weight: 600; letter-spacing: 2.2px; text-transform: uppercase">All online</div>
-      <div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 34px; line-height: 1.08; margin-top: 2px; white-space: nowrap">Apply in 5–10 minutes</div>
-      <div style="font-size: 13px; line-height: 1.45; margin-top: 5px">I read every application myself. A real person replies within 5 business days.</div>
-    </div>
-    <div style="flex: none; width: 250px; border-left: 1px solid rgba(19,16,9,0.35); padding-left: 20px">
-      <div style="font-size: 12px; font-weight: 600; letter-spacing: 2.2px; text-transform: uppercase">Apply now</div>
-      <div style="font-size: 15px; font-weight: 600; line-height: 1.3; margin-top: 4px; white-space: nowrap">contractor.dustwhisperers.com</div>
+      <div class="label">All online</div>
+      <div class="d" style="font-size: 32px; line-height: 36px; font-weight: 800; letter-spacing: -0.03em">Apply in 5–10 minutes</div>
+      <div style="font-size: 14px; line-height: 20px; margin-top: 2px">I read every application myself. A real person replies within 5 business days.</div>
+      <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px"><span class="pill">Apply now</span><span style="font-size: 16px; line-height: 22px; font-weight: 700">contractor.dustwhisperers.com</span></div>
     </div>
   </div>
-</div>
 </section>
 </body>
 </html>
