@@ -89,7 +89,8 @@ Garamond and DM Sans. All four typefaces load from Google Fonts.
 
 The room behind the top of the customer front is
 `source/assets/living-room.jpg`, an illustrative image. The cleaner sheet and
-the cleaning companies sheet use no photograph.
+the cleaning companies sheet use no photograph. The pale arcs in their top
+right corner and bottom band are the logo's three arcs, drawn large.
 
 The opening drawn on the cleaner sheet is an example, shown the way the Clean
 Smart app shows one.
